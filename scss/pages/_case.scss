@@ -501,6 +501,21 @@ $gutter: 18;
     flex: 1;
     font-family: $f-display;
     @include type(400, 64, 64, 0.64);
+    transition: color 0.3s;
+
+    span {
+      display: inline-block;
+      font-family: $f-sans;
+      transition: translate 0.4s $ease-out;
+    }
+
+    &:hover {
+      color: $c-lime;
+
+      span {
+        translate: u(12) 0;
+      }
+    }
   }
 }
 

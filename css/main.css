@@ -2267,6 +2267,18 @@ li:hover .case-palette__chip {
   font-size: calc(64 * var(--u));
   line-height: calc(64 * var(--u));
   letter-spacing: calc(0.64 * var(--u));
+  transition: color 0.3s;
+}
+.case-next__title span {
+  display: inline-block;
+  font-family: "Pretendard", "Pretendard Variable", -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  transition: translate 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.case-next__title:hover {
+  color: #97fd31;
+}
+.case-next__title:hover span {
+  translate: calc(12 * var(--u)) 0;
 }
 
 .case-viewer {
