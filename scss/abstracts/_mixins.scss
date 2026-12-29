@@ -39,3 +39,18 @@
   height: u($size);
   border-radius: 50%;
 }
+
+// Type for the phone layout. Small text stops shrinking on narrow phones:
+// body copy (16+) never drops below 16px, labels never below 13px.
+@mixin type-mobile($weight, $size, $lh, $ls: 0) {
+  font-weight: $weight;
+  @if $size >= 16 and $size <= 20 {
+    font-size: max(16px, u($size));
+  } @else if $size < 16 {
+    font-size: max(13px, u($size));
+  } @else {
+    font-size: u($size);
+  }
+  line-height: calc($lh / $size);
+  letter-spacing: u($ls);
+}

@@ -56,20 +56,20 @@ $mobile-u: "min(100vw, 520px) / 390";
     .section-head {
       &__label {
         @include flow;
-        @include type(500, 15, 22, 0);
+        @include type-mobile(500, 15, 22, 0);
       }
 
       &__title {
         @include flow;
         margin-top: u(20);
-        @include type(400, 78, 82, 0.78);
+        @include type-mobile(400, 78, 82, 0.78);
         white-space: nowrap; // letters are inline-blocks: never break inside a word
       }
 
       &__lead {
         @include flow;
         margin-top: u(20);
-        @include type(500, 18, 28, -0.4);
+        @include type-mobile(500, 18, 28, -0.4);
       }
 
       &__rule {
@@ -91,7 +91,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         @include flow;
         align-self: flex-start;
         padding: u(14) 0;
-        @include type(500, 15, 22, 0.3);
+        @include type-mobile(500, 15, 22, 0.3);
       }
     }
 
@@ -103,13 +103,13 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__logo {
         position: static;
         align-self: flex-start;
-        @include type(800, 24, 44);
+        @include type-mobile(800, 24, 44);
       }
 
       &__meta {
         top: u(16);
         right: u($gutter);
-        @include type(400, 14, 44, 0.4);
+        @include type-mobile(400, 14, 44, 0.4);
       }
 
       &__intro {
@@ -133,7 +133,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__title {
         position: static;
         margin-top: u(16);
-        @include type(900, 66, 74, -0.6);
+        @include type-mobile(900, 66, 74, -0.6);
       }
 
       // sits right after "MEETS", on the second line of the title
@@ -147,7 +147,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__lead {
         @include flow;
         margin-top: u(18);
-        @include type(500, 18, 28, -0.3);
+        @include type-mobile(500, 18, 28, -0.3);
       }
 
       &__visual {
@@ -165,7 +165,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         position: static;
         order: 2;
         margin-top: u(28);
-        @include type(500, 16, 26);
+        @include type-mobile(500, 16, 26);
       }
 
       &__scroll {
@@ -177,7 +177,7 @@ $mobile-u: "min(100vw, 520px) / 390";
     .focus {
       &__headline {
         @include flow;
-        @include type(400, 106, 108, 1);
+        @include type-mobile(400, 106, 108, 1);
         white-space: nowrap;
       }
 
@@ -189,7 +189,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__motto {
         @include flow;
         margin-top: u(28);
-        @include type(700, 26, 34, 0);
+        @include type-mobile(700, 26, 34, 0);
       }
 
       &__rule-left {
@@ -208,12 +208,12 @@ $mobile-u: "min(100vw, 520px) / 390";
 
       &__copy-title {
         @include flow;
-        @include type(700, 22, 30, 0);
+        @include type-mobile(700, 22, 30, 0);
       }
 
       &__copy-body {
         @include flow;
-        @include type(500, 17, 27, 0);
+        @include type-mobile(500, 17, 27, 0);
 
         br {
           display: none; // let the sentence fill the line
@@ -237,8 +237,8 @@ $mobile-u: "min(100vw, 520px) / 390";
           @include flow;
         }
 
-        dt { @include type(600, 15, 22, 0); }
-        dd { @include type(400, 14, 22, 0); text-align: right; }
+        dt { @include type-mobile(600, 15, 22, 0); }
+        dd { @include type-mobile(400, 14, 22, 0); text-align: right; }
       }
 
       &__barcode {
@@ -289,20 +289,20 @@ $mobile-u: "min(100vw, 520px) / 390";
 
       &__label {
         @include flow;
-        @include type(500, 15, 22, 0);
+        @include type-mobile(500, 15, 22, 0);
       }
 
       &__title {
         @include flow;
         margin-top: u(20);
-        @include type(400, 78, 82, 0.78);
+        @include type-mobile(400, 78, 82, 0.78);
         white-space: nowrap;
       }
 
       &__lead {
         @include flow;
         margin-top: u(20);
-        @include type(600, 18, 28, -0.4);
+        @include type-mobile(600, 18, 28, -0.4);
       }
 
       &__rule {
@@ -320,13 +320,13 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__hello {
         @include flow;
         margin-top: u(36);
-        @include type(700, 28, 36, 0);
+        @include type-mobile(700, 28, 36, 0);
       }
 
       &__desc {
         @include flow;
         margin-top: u(14);
-        @include type(500, 17, 28, -0.4);
+        @include type-mobile(500, 17, 28, -0.4);
       }
 
       &__rule-bottom {
@@ -339,7 +339,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__footer {
         @include flow;
         padding: u(14) 0;
-        @include type(500, 15, 22, 0.3);
+        @include type-mobile(500, 15, 22, 0.3);
       }
     }
 
@@ -356,9 +356,9 @@ $mobile-u: "min(100vw, 520px) / 390";
         margin-top: u(12);
       }
 
-      &__label { @include type(500, 14, 22, 0); left: u(18); }
-      &__title { @include type(700, 24, 30, 0); left: u(18); }
-      &__desc { @include type(500, 15, 24, -0.4); left: u(18); top: u(93); }
+      &__label { @include type-mobile(500, 14, 22, 0); left: u(18); }
+      &__title { @include type-mobile(700, 24, 30, 0); left: u(18); }
+      &__desc { @include type-mobile(500, 15, 24, -0.4); left: u(18); top: u(93); }
     }
 
     // ---------- 04 works ----------
@@ -368,7 +368,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__count {
         top: u(28);
         right: u($gutter);
-        @include type(400, 20, 22);
+        @include type-mobile(400, 20, 22);
       }
 
       &__grid {
@@ -385,10 +385,10 @@ $mobile-u: "min(100vw, 520px) / 390";
         padding: u(26);
       }
 
-      &__soon-top { @include type(700, 14, 22, 0.8); }
-      &__soon-bottom { @include type(500, 14, 22, 0.4); }
-      &__soon-bottom p { @include type(500, 17, 27, -0.36); }
-      &__soon-title { @include type(400, 76, 76, 0.7); }
+      &__soon-top { @include type-mobile(700, 14, 22, 0.8); }
+      &__soon-bottom { @include type-mobile(500, 14, 22, 0.4); }
+      &__soon-bottom p { @include type-mobile(500, 17, 27, -0.36); }
+      &__soon-title { @include type-mobile(400, 76, 76, 0.7); }
 
       .section-foot__left {
         display: none;
@@ -397,18 +397,18 @@ $mobile-u: "min(100vw, 520px) / 390";
 
     .work-card {
       &__thumb { height: u(430); }
-      &__tag { @include type(700, 13, 20, 0.4); }
-      &__num { @include type(400, 120, 124); }
-      &__meta { @include type(500, 14, 20, 0.4); }
-      &__title { @include type(700, 24, 32, -0.5); word-break: keep-all; }
-      &__desc { @include type(400, 16, 26, -0.3); color: $c-gray; }
-      &__tools { @include type(500, 13, 20, 0.6); }
+      &__tag { @include type-mobile(700, 13, 20, 0.4); }
+      &__num { @include type-mobile(400, 120, 124); }
+      &__meta { @include type-mobile(500, 14, 20, 0.4); }
+      &__title { @include type-mobile(700, 24, 32, -0.5); word-break: keep-all; }
+      &__desc { @include type-mobile(400, 16, 26, -0.3); color: $c-gray; }
+      &__tools { @include type-mobile(500, 13, 20, 0.6); }
     }
 
     // ---------- 05 skills ----------
     .skills {
       .section-head__title {
-        @include type(400, 70, 76, 0.7);
+        @include type-mobile(400, 70, 76, 0.7);
       }
 
       &__roles,
@@ -419,7 +419,7 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__caption {
         position: static;
         margin-top: u(40);
-        @include type(700, 15, 22, 0.8);
+        @include type-mobile(700, 15, 22, 0.8);
       }
     }
 
@@ -433,9 +433,9 @@ $mobile-u: "min(100vw, 520px) / 390";
       gap: u(14);
       padding: u(16) 0;
 
-      &__index { @include type(500, 14, 20, 0); }
-      &__name { @include type(700, 25, 34, -0.5); }
-      &__cat { @include type(500, 13, 18, 0); text-align: right; }
+      &__index { @include type-mobile(500, 14, 20, 0); }
+      &__name { @include type-mobile(700, 25, 34, -0.5); white-space: nowrap; }
+      &__cat { @include type-mobile(500, 13, 18, 0); text-align: right; }
     }
 
     .process-grid {
@@ -451,9 +451,9 @@ $mobile-u: "min(100vw, 520px) / 390";
       gap: u(20);
       padding: u(22);
 
-      &__step { @include type(400, 40, 44); }
-      &__title { @include type(700, 22, 30, 0.3); margin-bottom: u(4); }
-      &__desc { @include type(400, 16, 26, -0.3); color: $c-gray; }
+      &__step { @include type-mobile(400, 40, 44); }
+      &__title { @include type-mobile(700, 22, 30, 0.3); margin-bottom: u(4); }
+      &__desc { @include type-mobile(400, 16, 26, -0.3); color: $c-gray; }
     }
 
     // ---------- 06 contact ----------
@@ -462,32 +462,32 @@ $mobile-u: "min(100vw, 520px) / 390";
 
       &__label {
         @include flow;
-        @include type(500, 15, 22, 0);
+        @include type-mobile(500, 15, 22, 0);
       }
 
       &__logo {
         top: u(28);
         right: u($gutter);
-        @include type(700, 18, 22);
+        @include type-mobile(700, 18, 22);
       }
 
       &__headline {
         @include flow;
         margin-top: u(24);
-        @include type(400, 78, 80, 0.78);
+        @include type-mobile(400, 78, 80, 0.78);
         white-space: nowrap;
       }
 
       &__lead {
         @include flow;
         margin-top: u(22);
-        @include type(500, 18, 28, -0.4);
+        @include type-mobile(500, 18, 28, -0.4);
       }
 
       &__email-label {
         @include flow;
         margin-top: u(36);
-        @include type(700, 14, 20, 0.8);
+        @include type-mobile(700, 14, 20, 0.8);
       }
 
       &__email {
@@ -495,7 +495,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         inset: auto;
         align-self: flex-start;
         padding: u(6) 0 u(10);
-        @include type(700, 32, 40, -0.8);
+        @include type-mobile(700, 32, 40, -0.8);
 
         &::after {
           top: auto;
@@ -513,7 +513,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         position: static;
         align-items: flex-start;
         margin-top: u(24);
-        @include type(500, 15, 24, -0.2);
+        @include type-mobile(500, 15, 24, -0.2);
         word-break: keep-all;
       }
 
@@ -536,7 +536,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         position: relative;
         margin-top: u(-150);
         @include circle(124);
-        @include type(900, 20, 24, 0.3);
+        @include type-mobile(900, 20, 24, 0.3);
       }
 
       .section-foot__rule { order: 3; margin-top: u(44); }
@@ -546,14 +546,14 @@ $mobile-u: "min(100vw, 520px) / 390";
       &__copy {
         @include flow;
         margin-top: u(16);
-        @include type(400, 14, 22, 0);
+        @include type-mobile(400, 14, 22, 0);
       }
 
       &__top {
         position: static;
         align-self: flex-start;
         padding: u(11) 0;
-        @include type(500, 15, 22, 0.4);
+        @include type-mobile(500, 15, 22, 0.4);
       }
     }
 
@@ -569,7 +569,7 @@ $mobile-u: "min(100vw, 520px) / 390";
 
     .pill {
       padding: u(12) u(24);
-      @include type(500, 16, 24, 0.5);
+      @include type-mobile(500, 16, 24, 0.5);
     }
   }
 }
@@ -605,7 +605,7 @@ $mobile-u: "min(100vw, 520px) / 390";
     }
 
     .works__soon-title {
-      @include type(400, 60, 62, 0.6);
+      @include type-mobile(400, 60, 62, 0.6);
     }
   }
 }

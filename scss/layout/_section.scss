@@ -48,6 +48,11 @@
       filter: none;
     }
   }
+
+  // project pages: the shader normally paints this block dark
+  .case-end {
+    background: $c-dark;
+  }
 }
 
 // Shared horizontal rules

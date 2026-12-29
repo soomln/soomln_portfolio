@@ -1,0 +1,424 @@
+@use "../abstracts" as *;
+
+// Phone / small-tablet layout for the project pages (≤ 899px).
+// Same opt-in (<html data-mobile>) and unit as the home page:
+// u(16) is about 16px on a 390px phone.
+$bp-mobile: 899px;
+$gutter: 20;
+
+@media (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    .case-header {
+      padding: u(8) u($gutter);
+      @include type-mobile(500, 14, 20, 0.3);
+
+      &__logo {
+        @include type-mobile(800, 22, 28);
+      }
+
+      // fingertip-sized targets, even on 320px phones
+      &__back,
+      &__logo {
+        display: inline-flex;
+        align-items: center;
+        min-width: 44px;
+        min-height: 44px;
+      }
+    }
+
+    .case-page {
+      padding: 0 u($gutter);
+    }
+
+    // ---------- cover ----------
+    .case-hero {
+      padding-top: u(104);
+
+      &__label {
+        @include type-mobile(700, 14, 20, 0.8);
+      }
+
+      &__title {
+        margin-top: u(16);
+        @include type-mobile(400, 62, 68, 0.6);
+        white-space: nowrap; // letters are inline-blocks: never break inside a word
+      }
+
+      &__lead {
+        margin-top: u(24);
+        @include type-mobile(500, 18, 29, -0.4);
+        word-break: keep-all;
+
+        br {
+          display: none; // let the sentence fill the line
+        }
+      }
+    }
+
+    .case-meta {
+      grid-template-columns: minmax(0, 1fr);
+      margin-top: u(40);
+
+      > div {
+        display: grid;
+        grid-template-columns: u(76) minmax(0, 1fr);
+        align-items: baseline;
+        padding: u(14) 0;
+        border-bottom: 1px solid rgba($c-black, 0.2);
+      }
+
+      dt {
+        @include type-mobile(700, 13, 20, 0.6);
+      }
+
+      dd {
+        margin-top: 0;
+        @include type-mobile(500, 17, 26, -0.2);
+        word-break: keep-all;
+      }
+    }
+
+    .case-cover {
+      margin-top: u(36);
+      border-radius: u(14);
+    }
+
+    // ---------- sections: heading above content ----------
+    .case-section {
+      display: block;
+      padding-top: u(96);
+
+      &__head {
+        position: static;
+      }
+
+      &__num {
+        @include type-mobile(500, 15, 22, 0);
+      }
+
+      &__title {
+        margin-top: u(8);
+        @include type-mobile(400, 60, 66, 0.6);
+        white-space: nowrap;
+      }
+
+      &__body {
+        padding-top: u(28);
+      }
+    }
+
+    .case-lead {
+      @include type-mobile(700, 24, 34, -0.6);
+      word-break: keep-all;
+    }
+
+    .case-text {
+      margin-top: u(18);
+      @include type-mobile(400, 17, 29, -0.3);
+
+      &--small {
+        @include type-mobile(500, 14, 23, -0.2);
+        color: $c-gray;
+      }
+    }
+
+    .case-points {
+      margin-top: u(24);
+
+      li {
+        gap: u(12);
+        padding: u(14) 0;
+        @include type-mobile(500, 17, 26, -0.3);
+        word-break: keep-all;
+      }
+    }
+
+    .case-caption {
+      margin: u(44) 0 u(16);
+      @include type-mobile(700, 14, 20, 0.8);
+
+      &:first-child {
+        margin-top: 0;
+      }
+    }
+
+    // ---------- one column; two from 680px ----------
+    .case-type,
+    .case-compare,
+    .case-gallery,
+    .case-steps,
+    .case-issues {
+      grid-template-columns: minmax(0, 1fr);
+      gap: u(20);
+    }
+
+    .case-palette {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: u(20) u(14);
+
+      li {
+        @include type-mobile(500, 14, 21, 0);
+        color: $c-gray;
+      }
+
+      b {
+        @include type-mobile(700, 15, 21, 0.3);
+      }
+
+      &__chip {
+        height: u(96);
+        border-radius: u(12);
+      }
+    }
+
+    .case-type {
+      &__card {
+        padding: u(24);
+      }
+
+      &__sample {
+        @include type-mobile(800, 84, 92, -1.4);
+      }
+
+      &__name {
+        margin-top: u(10);
+        @include type-mobile(700, 22, 30);
+      }
+
+      &__use {
+        @include type-mobile(500, 15, 23, 0);
+        color: $c-gray;
+        word-break: keep-all;
+      }
+    }
+
+    .case-compare figcaption {
+      @include type-mobile(500, 15, 24, -0.2);
+    }
+
+    .case-gallery figcaption {
+      @include type-mobile(700, 13, 20, 0.6);
+    }
+
+    .case-steps {
+      gap: u(28);
+
+      li {
+        padding-top: u(16);
+      }
+
+      &__num {
+        @include type-mobile(400, 40, 44);
+      }
+
+      h3 {
+        margin-top: u(8);
+        @include type-mobile(700, 22, 30);
+      }
+
+      p {
+        margin-top: u(6);
+        @include type-mobile(400, 16, 27, -0.3);
+      }
+    }
+
+    .case-issues {
+      margin-top: u(28);
+    }
+
+    .case-issue {
+      padding: u(24);
+
+      &__tag {
+        @include type-mobile(700, 13, 19, 0.5);
+      }
+
+      &__title {
+        margin-top: u(14);
+        @include type-mobile(700, 22, 31, -0.4);
+        word-break: keep-all;
+      }
+
+      &__problem,
+      &__solution {
+        @include type-mobile(400, 16, 27, -0.3);
+      }
+
+      &__problem {
+        color: $c-gray;
+      }
+
+      &__solution {
+        font-weight: 500;
+      }
+    }
+
+    // long lines scroll inside the box, never the page
+    .case-code {
+      margin-top: u(32);
+      padding: u(20);
+      border-radius: u(14);
+
+      &__label {
+        @include type-mobile(700, 13, 20, 0.6);
+      }
+
+      code {
+        font-size: max(13px, u(14));
+      }
+    }
+
+    // ---------- long detail page: edge to edge ----------
+    .case-viewer {
+      width: auto;
+      max-width: none;
+      margin: u(28) u(-$gutter) 0;
+      border-inline: 0;
+      border-radius: 0;
+
+      img {
+        scroll-margin-top: 72px;
+      }
+    }
+
+    // chapters as one swipeable row
+    .case-index {
+      display: flex;
+      margin: u(24) u(-$gutter) 0;
+      padding: 0 u($gutter);
+      overflow-x: auto;
+      scrollbar-width: none;
+      border-top: 0;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      li {
+        flex: none;
+      }
+
+      li + li {
+        margin-left: u(8);
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 u(16);
+        border: 1px solid rgba($c-black, 0.25);
+        border-radius: 999px;
+        @include type-mobile(500, 15, 22, -0.2);
+        color: $c-gray;
+        white-space: nowrap;
+
+        &::before {
+          display: none;
+        }
+
+        &:hover,
+        &.is-active {
+          padding-left: u(16);
+        }
+
+        &.is-active {
+          background: $c-lime;
+          border-color: $c-lime;
+          color: $c-dark;
+        }
+      }
+    }
+
+    // ---------- dark closing block ----------
+    .case-end {
+      margin: u(112) u(-$gutter) 0;
+      padding: u(88) u($gutter) u(24);
+
+      &__title {
+        @include type-mobile(400, 72, 78, 0.7);
+        white-space: nowrap;
+      }
+
+      &__text {
+        margin-top: u(28);
+        @include type-mobile(500, 17, 30, -0.4);
+      }
+
+      &__rule {
+        margin-top: u(72);
+      }
+
+      &__copy {
+        @include type-mobile(500, 14, 44, 0);
+        margin-top: u(10);
+      }
+
+      &__top {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-top: u(10);
+        @include type-mobile(500, 15, 22, 0.2);
+      }
+    }
+
+    .case-next {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: u(14);
+      margin-top: u(64);
+
+      &__label {
+        @include type-mobile(700, 14, 20, 0.8);
+        color: rgba($c-white, 0.7);
+      }
+
+      &__title {
+        flex: none;
+        @include type-mobile(400, 48, 56, 0.5);
+      }
+
+      .pill {
+        margin-top: u(10);
+      }
+    }
+  }
+}
+
+// large phones in landscape / small tablets: 40px side margins like the home page
+@media (min-width: 600px) and (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    .case-header,
+    .case-page {
+      padding-inline: 40px;
+    }
+
+    .case-end {
+      margin-inline: -40px;
+      padding-inline: 40px;
+    }
+
+    .case-viewer,
+    .case-index {
+      margin-inline: -40px;
+    }
+
+    .case-index {
+      padding-inline: 40px;
+    }
+  }
+}
+
+@media (min-width: 680px) and (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    .case-type,
+    .case-compare,
+    .case-gallery,
+    .case-steps,
+    .case-issues {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+  }
+}

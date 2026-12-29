@@ -205,3 +205,23 @@
     }
   }
 }
+
+// small laptops: the 1440 scale would make the card text unreadable
+@media (min-width: 900px) and (max-width: 1199px) {
+  .work-card {
+    &__thumb {
+      height: u(400);
+    }
+
+    &__meta,
+    &__desc,
+    &__tools {
+      font-size: max(12px, u(15));
+      line-height: 1.6;
+    }
+
+    &__tools {
+      font-size: 12px;
+    }
+  }
+}
