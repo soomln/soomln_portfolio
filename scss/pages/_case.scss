@@ -80,6 +80,13 @@ $gutter: 18;
   }
 }
 
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: u(12);
+  margin-top: u(40);
+}
+
 .case-cover {
   margin: u(64) 0 0;
   border-radius: u(20);
@@ -292,6 +299,11 @@ $gutter: 18;
   grid-template-columns: repeat(3, 1fr);
   gap: u(24);
   margin-top: u(40);
+
+  // full-width strips, one per row
+  &--wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
   figure {
     margin: 0;

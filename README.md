@@ -11,9 +11,10 @@ Figma로 디자인하고 HTML / Sass / 바닐라 JavaScript로 직접 구현했�
 
 | No. | 프로젝트 | 내용 | 도구 |
 |---|---|---|---|
-| 01 | [Soomln 포트폴리오 웹사이트](project-portfolio.html) | 이 사이트. WebGL 연기 배경과 커서 인터랙션 | Figma · Sass · WebGL |
-| 02 | [DAYLONG 수분 세럼 상세페이지](project-daylong.html) | 속건조 직장인의 하루를 따라가는 화장품 상세페이지 (11개 섹션) | Figma · Photoshop · AI 이미지 |
-| 03 | [ROLL 36 하프넥 니트 상세페이지](project-roll36.html) | 필름 한 롤 콘셉트의 남녀 공용 니트 상세페이지 (6개 섹션) | Figma · Photoshop · AI 이미지 |
+| 01 | [CallBack 취업 준비 플랫폼](project-callback.html) | 팀 프로젝트. 메인 페이지, 헤더·푸터, 공통 컴포넌트와 Git 관리 담당 | Next.js · React · Sass |
+| 02 | [Soomln 포트폴리오 웹사이트](project-portfolio.html) | 이 사이트. WebGL 연기 배경과 커서 인터랙션 | Figma · Sass · WebGL |
+| 03 | [DAYLONG 수분 세럼 상세페이지](project-daylong.html) | 속건조 직장인의 하루를 따라가는 화장품 상세페이지 (11개 섹션) | Figma · Photoshop · AI 이미지 |
+| 04 | [ROLL 36 하프넥 니트 상세페이지](project-roll36.html) | 필름 한 롤 콘셉트의 남녀 공용 니트 상세페이지 (6개 섹션) | Figma · Photoshop · AI 이미지 |
 
 DAYLONG과 ROLL 36은 포트폴리오를 위한 **가상 브랜드**이며, 상세페이지 속 수치·후기·사이즈는 예시 데이터입니다.
 

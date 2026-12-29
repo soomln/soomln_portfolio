@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko" data-mobile>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- auto:head -->
+    <title>CallBack 취업 준비 플랫폼 — Project 01 · Soomln</title>
+    <meta name="description" content="개발자 취업 준비를 돕는 팀 프로젝트. 메인 페이지와 헤더, 푸터, 공통 컴포넌트를 맡아 구현했습니다." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="CallBack 취업 준비 플랫폼 — Project 01 · Soomln" />
+    <meta property="og:description" content="개발자 취업 준비를 돕는 팀 프로젝트. 메인 페이지와 헤더, 푸터, 공통 컴포넌트를 맡아 구현했습니다." />
+    <meta property="og:image" content="https://soomln.github.io/soomln_portfolio/assets/img/og/callback.jpg" />
+    <meta property="og:url" content="https://soomln.github.io/soomln_portfolio/project-callback.html" />
+    <!-- /auto:head -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="case">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
+    <canvas class="marble" id="marble" aria-hidden="true"></canvas>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__dot"></span>
+      <span class="cursor__ring"><span class="cursor__label">VIEW</span></span>
+    </div>
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+    <header class="case-header">
+      <a class="case-header__back" href="index.html#works" data-cursor="hover">← WORKS</a>
+      <a class="case-header__logo" href="index.html">Soomln</a>
+      <span class="case-header__index"><!-- auto:index -->PROJECT 01<!-- /auto:index --></span>
+    </header>
+
+    <main class="page case-page" id="main">
+      <!-- COVER ================================================ -->
+      <section class="case-hero">
+        <p class="case-hero__label" data-reveal><!-- auto:label -->PROJECT 01 — TEAM PROJECT<!-- /auto:label --></p>
+        <h1 class="case-hero__title" data-split>CALLBACK<br />CAREER.</h1>
+        <p class="case-hero__lead" data-reveal="0.1">이력서부터 면접 준비까지, 개발자의 취업 준비를 한곳에서 돕는 플랫폼입니다.<br />
+          팀에서 메인 페이지와 공통 화면의 퍼블리싱을 맡았습니다.</p>
+
+        <dl class="case-meta" data-reveal="0.2">
+          <div><dt>ROLE</dt><dd>퍼블리싱 · 프론트엔드 · Git 관리</dd></div>
+          <div><dt>YEAR</dt><dd>2026.07.15 – 08.21</dd></div>
+          <div><dt>TOOLS</dt><dd>Next.js · React · Sass Modules · Figma</dd></div>
+          <div><dt>TYPE</dt><dd>팀 프로젝트 (5명)</dd></div>
+        </dl>
+
+        <p class="case-links" data-reveal="0.25">
+          <a class="pill pill--dark" href="https://est-fe-13-3rd-project.vercel.app/" target="_blank" rel="noopener" data-cursor="hover">사이트 보기 ↗</a>
+          <a class="pill pill--dark" href="https://github.com/soomln/est_fe_13_3rd_project" target="_blank" rel="noopener" data-cursor="hover">GitHub 보기 ↗</a>
+        </p>
+
+        <figure class="case-cover" data-reveal="0.3">
+          <img src="assets/img/callback/cover.jpg" width="3200" height="1472" alt="CallBack 메인 첫 화면. ‘당신의 취업 과정을 최적화 하세요’ 문구와 AI 예상 질문, 면접 후기 카드" />
+        </figure>
+      </section>
+
+      <!-- 01 OVERVIEW -->
+      <section class="case-section">
+        <header class="case-section__head">
+          <p class="case-section__num">01 / OVERVIEW</p>
+          <h2 class="case-section__title" data-split>OVERVIEW.</h2>
+        </header>
+        <div class="case-section__body">
+          <p class="case-lead" data-reveal>흩어진 취업 준비를 한 흐름으로.</p>
+          <p class="case-text" data-reveal="0.1">CallBack은 이력서·자기소개서 작성, AI 면접 연습, 포트폴리오 관리, 기업 탐색을 한곳에 모은 서비스입니다.
+            다섯 명이 기능을 나눠 맡았고, 저는 방문자가 처음 만나는 메인 페이지와 모든 화면에 쓰이는 헤더, 푸터, 공통
+            컴포넌트를 담당했습니다.</p>
+        </div>
+      </section>
+
+      <!-- 02 MY ROLE -->
+      <section class="case-section">
+        <header class="case-section__head">
+          <p class="case-section__num">02 / MY ROLE</p>
+          <h2 class="case-section__title" data-split>MY ROLE.</h2>
+        </header>
+        <div class="case-section__body">
+          <ul class="case-points" data-reveal>
+            <li>메인 페이지 — 첫 화면부터 기능 소개까지 전체 섹션 구현</li>
+            <li>헤더와 푸터 — PC·태블릿·모바일 시안의 스타일 구현</li>
+            <li>공통 컴포넌트 — 태그, 카테고리 칩, 배지, 페이지네이션 등 제작</li>
+            <li>Git 관리 — 저장소 관리, 브랜치 규칙 정리, PR 확인과 병합</li>
+          </ul>
+          <p class="case-text case-text--small" data-reveal="0.1">
+            이력서, AI 면접, 기업 탐색 등 다른 기능은 팀원들이 구현했습니다. 서비스는 PC 화면으로 공개되어 있습니다.
+          </p>
+        </div>
+      </section>
+
+      <!-- 03 SCREENS -->
+      <section class="case-section">
+        <header class="case-section__head">
+          <p class="case-section__num">03 / SCREENS</p>
+          <h2 class="case-section__title" data-split>SCREENS.</h2>
+        </header>
+        <div class="case-section__body">
+          <p class="case-text" data-reveal style="margin-top: 0">직접 구현한 화면입니다. 화면 속 수치와 후기는 예시 데이터입니다.</p>
+          <ul class="case-gallery case-gallery--wide" data-stagger="0.06">
+            <li data-reveal><figure><img src="assets/img/callback/header.jpg" width="3200" height="168" alt="로고, 메뉴 네 개, 로그인과 회원가입 버튼이 있는 헤더" loading="lazy" /><figcaption>HEADER</figcaption></figure></li>
+            <li data-reveal><figure><img src="assets/img/callback/services.jpg" width="3200" height="1116" alt="이력서, 포트폴리오, AI 면접 등 서비스 카드 여섯 개" loading="lazy" /><figcaption>SERVICES</figcaption></figure></li>
+            <li data-reveal><figure><img src="assets/img/callback/features.jpg" width="3200" height="1476" alt="초록, 노랑, 보라 카드로 나눈 핵심 기능 소개" loading="lazy" /><figcaption>FEATURES</figcaption></figure></li>
+            <li data-reveal><figure><img src="assets/img/callback/footer.jpg" width="3200" height="568" alt="서비스, 회사, 고객지원 링크와 뉴스레터 입력창이 있는 푸터" loading="lazy" /><figcaption>FOOTER</figcaption></figure></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 04 PROBLEM &amp; SOLUTION -->
+      <section class="case-section">
+        <header class="case-section__head">
+          <p class="case-section__num">04 / PROBLEM &amp; SOLUTION</p>
+          <h2 class="case-section__title" data-split>PROBLEM.</h2>
+        </header>
+        <div class="case-section__body">
+          <ul class="case-issues" data-stagger="0.06" style="margin-top: 0">
+            <li class="case-issue" data-reveal>
+              <span class="case-issue__tag">PROBLEM 01</span>
+              <h3 class="case-issue__title">화면 폭마다 다른 시안 수치</h3>
+              <p class="case-issue__problem">헤더의 여백과 로고 폭이 화면 폭마다 달랐고, 모바일 로고에는 푸터의 값이 잘못 들어가 있었습니다.</p>
+              <p class="case-issue__solution">Figma 수치를 다시 확인해 로고 폭을 124px에서 130px로 바로잡고, 태블릿과 모바일 헤더 높이를 64px로 고정했습니다.</p>
+            </li>
+            <li class="case-issue" data-reveal>
+              <span class="case-issue__tag">PROBLEM 02</span>
+              <h3 class="case-issue__title">합칠 때 생긴 충돌</h3>
+              <p class="case-issue__problem">여러 작업을 합치면서 헤더, 푸터, 공통 컴포넌트에서 충돌이 나고 파일 경로가 어긋났습니다.</p>
+              <p class="case-issue__solution">충돌을 하나씩 정리하고 컴포넌트마다 폴더를 나눴습니다. 두 곳에 있던 메인 컴포넌트도 한 폴더로 모았습니다.</p>
+            </li>
+            <li class="case-issue" data-reveal>
+              <span class="case-issue__tag">PROBLEM 03</span>
+              <h3 class="case-issue__title">이미지가 뜰 때 밀리는 화면</h3>
+              <p class="case-issue__problem">기업 로고와 프로필 이미지에 크기가 없어, 늦게 뜨면 주변 내용이 밀릴 수 있었습니다.</p>
+              <p class="case-issue__solution">이미지에 가로와 세로 크기를 적어 자리를 미리 잡아 두었습니다.</p>
+            </li>
+            <li class="case-issue" data-reveal>
+              <span class="case-issue__tag">PROBLEM 04</span>
+              <h3 class="case-issue__title">웹 표준 검사 경고와 작은 글자</h3>
+              <p class="case-issue__problem">제목 없는 section 때문에 W3C 검사에서 경고가 나왔고, 첫 화면 카드에 9px 글자가 있었습니다.</p>
+              <p class="case-issue__solution">의미에 맞는 태그로 바꾸고 글자를 11px로 키웠습니다.</p>
+            </li>
+          </ul>
+
+          <div class="case-code" data-reveal>
+            <p class="case-code__label">SASS — 시안과 맞춘 이유를 남긴 헤더 코드</p>
+            <pre><code><span class="k">@media</span> (max-width: 768px)
+
+  .inner
+    padding: 0 20px
+
+  <span class="c">// Figma 모바일 로고 실측: 30.755 + gap 5.947 + 93.298 = 130px</span>
+  .logo img
+    width: 130px
+    height: auto</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSING (dark) ======================================= -->
+      <section class="case-end" data-marble-dark>
+        <h2 class="case-end__title" data-split>WHAT I<br />LEARNED<em>.</em></h2>
+        <p class="case-end__text" data-reveal>
+          버튼과 태그 같은 공통 컴포넌트를 먼저 잘 만들어 두면 팀 전체의 화면이 통일된다는 것을 배웠습니다. 여러 작업을
+          합치며 충돌을 겪고 나서는, 브랜치와 폴더, 이름 규칙을 미리 정하고 자주 공유해야 협업이 편하다는 것도 느꼈습니다.
+        </p>
+
+        <nav class="case-next" aria-label="다음 작품" data-reveal="0.1">
+          <p class="case-next__label">NEXT PROJECT</p>
+          <!-- auto:next --><a class="case-next__title" href="project-portfolio.html" data-cursor="hover">PORTFOLIO WEB. <span aria-hidden="true">→</span></a><!-- /auto:next -->
+          <a class="pill" href="index.html#works" data-cursor="hover">← BACK TO WORKS</a>
+        </nav>
+
+        <span class="rule rule--light case-end__rule"></span>
+        <p class="case-end__copy">© 2026 Soomln. All rights reserved.</p>
+        <a class="case-end__top" href="#" data-cursor="hover">BACK TO TOP ↑</a>
+      </section>
+    </main>
+
+    <script src="js/marble.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

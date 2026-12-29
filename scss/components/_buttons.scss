@@ -47,6 +47,18 @@
     color: $c-dark;
     translate: 0 u(-4);
   }
+
+  // on the light background
+  &--dark {
+    border-color: rgba($c-black, 0.4);
+    color: $c-black;
+
+    &:hover {
+      background: $c-dark;
+      border-color: $c-dark;
+      color: $c-white;
+    }
+  }
 }
 
 // Text link with growing underline

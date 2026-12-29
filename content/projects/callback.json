@@ -1,0 +1,13 @@
+{
+  "order": 1,
+  "slug": "callback",
+  "title": "CallBack 취업 준비 플랫폼",
+  "shortTitle": "CALLBACK",
+  "tag": "TEAM PROJECT",
+  "year": 2026,
+  "description": "개발자 취업 준비를 돕는 팀 프로젝트. 메인 페이지와 헤더, 푸터, 공통 컴포넌트를 맡아 구현했습니다.",
+  "tools": ["NEXT.JS", "REACT", "SASS"],
+  "thumbnail": "assets/img/work-callback.jpg",
+  "thumbnailAlt": "초록 배경 위에 놓인 CallBack의 AI 예상 질문 카드",
+  "ogImage": "assets/img/og/callback.jpg"
+}
