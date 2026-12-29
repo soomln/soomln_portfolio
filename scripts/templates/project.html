@@ -20,6 +20,8 @@
     <link rel="stylesheet" href="css/main.css" />
   </head>
   <body class="case">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
     <canvas class="marble" id="marble" aria-hidden="true"></canvas>
 
     <div class="cursor" aria-hidden="true">
@@ -34,7 +36,7 @@
       <span class="case-header__index"><!-- auto:index --><!-- /auto:index --></span>
     </header>
 
-    <main class="page case-page">
+    <main class="page case-page" id="main">
       <!-- COVER ================================================ -->
       <section class="case-hero">
         <p class="case-hero__label" data-reveal><!-- auto:label --><!-- /auto:label --></p>
@@ -105,11 +107,11 @@
           [작성: 만들면서 배운 점]
         </p>
 
-        <div class="case-next" data-reveal="0.1">
+        <nav class="case-next" aria-label="다음 작품" data-reveal="0.1">
           <p class="case-next__label">NEXT PROJECT</p>
           <!-- auto:next --><!-- /auto:next -->
           <a class="pill" href="index.html#works" data-cursor="hover">← BACK TO WORKS</a>
-        </div>
+        </nav>
 
         <span class="rule rule--light case-end__rule"></span>
         <p class="case-end__copy">© 2026 Soomln. All rights reserved.</p>

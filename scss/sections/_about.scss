@@ -74,7 +74,7 @@
   &__roles {
     @include center-y(1297, 404);
     @include trim;
-    @include type(500, 20, 28, -1);
+    @include type(500, 20, 28, -1.4); // "WEB PUBLISHER" ends with the rule below
   }
 
   &__rule-right {

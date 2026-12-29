@@ -1,11 +1,11 @@
-# Soomln — Web Designer Portfolio 2026
+# Soomln — Web Publisher Portfolio 2026
 
-웹디자이너 최수민의 포트폴리오 사이트입니다.
+웹 퍼블리셔 최수민의 포트폴리오 사이트입니다.
 Figma로 디자인하고 HTML / Sass / 바닐라 JavaScript로 직접 구현했습니다.
 
 **사이트 보기 → https://soomln.github.io/soomln_portfolio/**
 
-> 데스크톱 화면(1440px 기준)에 맞춰 제작했습니다. PC 브라우저에서 보시는 것을 권장합니다.
+> PC(1440px 기준)와 휴대폰, 태블릿 화면을 모두 지원합니다. 커서 인터랙션은 PC에서 볼 수 있습니다.
 
 ## 프로젝트
 
@@ -41,6 +41,10 @@ scss/
   utilities/              스크롤 등장 애니메이션
   sections/               메인 페이지 01 hero ~ 06 contact
   pages/                  케이스 스터디 페이지
+  responsive/             휴대폰·태블릿 화면 (899px 이하)
+content/projects/         작품 내용 파일 (작품 하나 = 파일 하나)
+scripts/                  내용 파일을 HTML에 반영하는 스크립트
+tests/                    자동 테스트
 css/main.css              Sass 빌드 결과물 (직접 수정하지 않음)
 js/main.js                커서, 스크롤 등장, 패럴랙스, 마그네틱 버튼
 js/marble.js              WebGL 연기 배경
@@ -56,6 +60,13 @@ npm run dev      # Sass 자동 빌드 + http://localhost:5173 서버 실행 (종
 ```
 
 > `index.html`을 더블클릭해서(file://) 열면 브라우저 보안 정책 때문에 WebGL 효과가 꺼지고 정적인 배경이 보입니다.
+
+## 작품 추가하기
+
+1. `npm run new -- 작품이름` — 내용 파일과 상세 페이지 틀을 만듭니다. 이름은 영문 소문자, 숫자, 하이픈으로 씁니다.
+2. `content/projects/작품이름.json`과 `project-작품이름.html`을 채우고 이미지를 넣습니다.
+3. `npm run build` — 메인 카드, 작품 번호, 다음 작품 링크, 공유 정보를 한 번에 반영합니다.
+4. `npm test` — 페이지 구조와 스크립트를 검사합니다.
 
 ## 출처
 

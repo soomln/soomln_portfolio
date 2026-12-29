@@ -32,6 +32,8 @@
   ※ 본문 문장은 초안입니다. 본인 말투로 다듬어 주세요.
 -->
   <body class="case">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
     <canvas class="marble" id="marble" aria-hidden="true"></canvas>
 
     <div class="cursor" aria-hidden="true">
@@ -46,7 +48,7 @@
       <span class="case-header__index"><!-- auto:index -->PROJECT 03<!-- /auto:index --></span>
     </header>
 
-    <main class="page case-page">
+    <main class="page case-page" id="main">
       <!-- COVER ================================================ -->
       <section class="case-hero">
         <p class="case-hero__label" data-reveal><!-- auto:label -->PROJECT 03 — DETAIL PAGE<!-- /auto:label --></p>
@@ -213,14 +215,16 @@
         <header class="case-section__head">
           <p class="case-section__num">04 / DETAIL PAGE</p>
           <h2 class="case-section__title" data-split>DETAIL.</h2>
-          <ol class="case-index" data-reveal="0.1">
-            <li><a href="#r36-01" data-cursor="hover">01 커버</a></li>
-            <li><a href="#r36-02" data-cursor="hover">02 컬러</a></li>
-            <li><a href="#r36-03" data-cursor="hover">03 스타일링</a></li>
-            <li><a href="#r36-04" data-cursor="hover">04 디테일</a></li>
-            <li><a href="#r36-05" data-cursor="hover">05 상품 정보</a></li>
-            <li><a href="#r36-06" data-cursor="hover">06 마무리</a></li>
-          </ol>
+          <nav aria-label="상세페이지 목차">
+            <ol class="case-index" data-reveal="0.1">
+              <li><a href="#r36-01" data-cursor="hover">01 커버</a></li>
+              <li><a href="#r36-02" data-cursor="hover">02 컬러</a></li>
+              <li><a href="#r36-03" data-cursor="hover">03 스타일링</a></li>
+              <li><a href="#r36-04" data-cursor="hover">04 디테일</a></li>
+              <li><a href="#r36-05" data-cursor="hover">05 상품 정보</a></li>
+              <li><a href="#r36-06" data-cursor="hover">06 마무리</a></li>
+            </ol>
+          </nav>
         </header>
         <div class="case-section__body">
           <p class="case-text" data-reveal style="margin-top: 0">
@@ -365,11 +369,11 @@
           동작하는지 조금씩 이해할 수 있었습니다.
         </p>
 
-        <div class="case-next" data-reveal="0.1">
+        <nav class="case-next" aria-label="다음 작품" data-reveal="0.1">
           <p class="case-next__label">NEXT PROJECT</p>
           <!-- auto:next --><a class="case-next__title" href="project-portfolio.html" data-cursor="hover">PORTFOLIO WEB. <span aria-hidden="true">→</span></a><!-- /auto:next -->
           <a class="pill" href="index.html#works" data-cursor="hover">← BACK TO WORKS</a>
-        </div>
+        </nav>
 
         <span class="rule rule--light case-end__rule"></span>
         <p class="case-end__copy">© 2026 Soomln. All rights reserved.</p>

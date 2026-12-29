@@ -1,20 +1,6 @@
 @use "../abstracts" as *;
 
 .hero {
-  &__logo {
-    @include pos(20, 20);
-    @include type(800, 36);
-    line-height: u(53);
-  }
-
-  &__meta {
-    position: absolute;
-    top: u(20);
-    right: u(20);
-    @include type(300, 24, 38, 1.2);
-    color: $c-gray;
-  }
-
   // Left column (Figma "Frame 5": 20, 255 / 570 × 412)
   &__intro {
     @include pos(20, 255, 570, 412);

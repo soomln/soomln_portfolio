@@ -25,6 +25,8 @@
   새 작업물을 추가할 때는 이 파일을 복사해 내용과 이미지만 바꾸면 됩니다.
 -->
 <body class="case">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
   <canvas class="marble" id="marble" aria-hidden="true"></canvas>
 
   <div class="cursor" aria-hidden="true">
@@ -39,7 +41,7 @@
     <span class="case-header__index"><!-- auto:index -->PROJECT 01<!-- /auto:index --></span>
   </header>
 
-  <main class="page case-page">
+  <main class="page case-page" id="main">
 
     <!-- COVER ================================================ -->
     <section class="case-hero">
@@ -47,7 +49,7 @@
       <h1 class="case-hero__title" data-split>SOOMLN<br />PORTFOLIO.</h1>
       <p class="case-hero__lead" data-reveal="0.1">
         디자인을 이해하고, 코드로 경험을 완성합니다.<br />
-        그 문장을 보여 주기 위해 포트폴리오 사이트 자체를 첫 번째 프로젝트로 만들었습니다.
+        그 문장을 보여 주기 위해 포트폴리오 사이트 자체를 직접 디자인하고 구현했습니다.
       </p>
 
       <dl class="case-meta" data-reveal="0.2">
@@ -77,7 +79,7 @@
         </p>
         <ul class="case-points" data-reveal="0.2">
           <li>6개 섹션으로 이어지는 원페이지 구성</li>
-          <li>1440px 시안 비율을 그대로 유지하는 데스크톱 웹</li>
+          <li>PC에서는 1440px 시안 비율을 지키고, 휴대폰에서는 한 단으로 바뀌는 반응형 웹</li>
           <li>커서에 반응해 흩어지는 WebGL 연기 배경</li>
         </ul>
       </div>
@@ -224,11 +226,11 @@
         ‘디자인을 코드로 완성한다’는 말의 의미를 체감했습니다.
       </p>
 
-      <div class="case-next" data-reveal="0.1">
+      <nav class="case-next" aria-label="다음 작품" data-reveal="0.1">
         <p class="case-next__label">NEXT PROJECT</p>
         <!-- auto:next --><a class="case-next__title" href="project-daylong.html" data-cursor="hover">DAYLONG. <span aria-hidden="true">→</span></a><!-- /auto:next -->
         <a class="pill" href="index.html#works" data-cursor="hover">← BACK TO WORKS</a>
-      </div>
+      </nav>
 
       <span class="rule rule--light case-end__rule"></span>
       <p class="case-end__copy">© 2026 Soomln. All rights reserved.</p>

@@ -262,3 +262,9 @@ test('메인의 header와 footer는 main 밖에 있다', async () => {
   - 결정: 제목 크기는 표의 값보다 조금 줄였다(표지 68 → 62). 320px에서 `HYDRA SERUM.`이 한 줄에 들어가야 하기 때문이다.
   - 고친 버그: WebGL을 못 쓰는 환경에서 `.case-end`가 흰 바탕에 흰 글자로 나왔다. 어두운 배경을 넣었다. 1440px 비교에서 이 부분만 전과 다르다.
   - 남은 점: 900~1199px 상세 페이지는 데스크톱 비율을 그대로 써서 작은 글자가 8.5px까지 줄어든다. 계획 범위 밖이라 그대로 두었다.
+- Task 5 완료: `header`·`main`·`footer`·`nav` 구조, 본문 바로가기, 공유 정보, 직무 문구. 테스트 37개 통과, 5개 폭 점검 통과. 로고와 연도, Contact 위치는 전과 같다.
+  - 새로 찍은 이미지: `case/cover.jpg`, `section-01·02·03·05.jpg`, `og/portfolio.jpg`, `og/home.jpg`. `work-portfolio.jpg`와 `section-06.jpg`에는 옛 문구가 없어 그대로 두었다.
+  - 결정: `case/figma-about.png`는 디자인 당시의 Figma 시안이므로 `WEB DESIGNER`가 보여도 고치지 않는다.
+  - 결정: About의 `WEB PUBLISHER`가 아래 선보다 길어져 글자 간격을 -1에서 -1.4로 줄였다.
+  - 결정: 모바일이 생겨 사실과 달라진 문구(README의 PC 권장, 포트폴리오 상세의 "데스크톱 웹")를 함께 고쳤다.
+  - Task 6에서 할 일: CallBack 카드가 생기면 `section-04.jpg`를 다시 찍고 README 작품 표를 고친다.

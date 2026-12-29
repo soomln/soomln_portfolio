@@ -2,7 +2,7 @@
   "name": "soomln-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Soomln web designer portfolio — HTML / Sass / vanilla JS + WebGL marble",
+  "description": "Soomln web publisher portfolio — HTML / Sass / vanilla JS + WebGL marble",
   "scripts": {
     "build": "npm run sass && npm run works",
     "sass": "sass scss/main.scss css/main.css --no-source-map",

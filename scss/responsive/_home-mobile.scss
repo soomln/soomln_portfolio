@@ -95,14 +95,11 @@ $mobile-u: "min(100vw, 520px) / 390";
       }
     }
 
-    // ---------- 01 hero ----------
-    .hero {
-      min-height: 100svh;
-      padding-top: u(16);
-
+    // ---------- header (floats over the first screen) ----------
+    .site-header {
       &__logo {
-        position: static;
-        align-self: flex-start;
+        top: u(16);
+        left: u($gutter);
         @include type-mobile(800, 24, 44);
       }
 
@@ -111,6 +108,12 @@ $mobile-u: "min(100vw, 520px) / 390";
         right: u($gutter);
         @include type-mobile(400, 14, 44, 0.4);
       }
+    }
+
+    // ---------- 01 hero ----------
+    .hero {
+      min-height: 100svh;
+      padding-top: calc(#{u(16)} + max(44px, #{u(44)})); // room for the header
 
       &__intro {
         position: relative;
@@ -558,7 +561,7 @@ $mobile-u: "min(100vw, 520px) / 390";
     }
 
     // never smaller than a fingertip, even on 320px phones
-    .hero__logo,
+    .site-header__logo,
     .hero__arrow,
     .section-foot__right,
     .contact__top,
@@ -581,7 +584,11 @@ $mobile-u: "min(100vw, 520px) / 390";
       padding-inline: 40px;
     }
 
-    .hero__meta,
+    .site-header__logo {
+      left: 40px;
+    }
+
+    .site-header__meta,
     .works__count,
     .contact__logo {
       right: 40px;

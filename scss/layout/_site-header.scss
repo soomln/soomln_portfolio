@@ -1,0 +1,24 @@
+@use "../abstracts" as *;
+
+// Home page header: logo and year on top of the first screen (Figma 20, 20).
+// It takes no height of its own, so the hero keeps its place.
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+
+  &__logo {
+    @include pos(20, 20);
+    @include type(800, 36);
+    line-height: u(53);
+    color: $c-black;
+  }
+
+  &__meta {
+    position: absolute;
+    top: u(20);
+    right: u(20);
+    @include type(300, 24, 38, 1.2);
+    color: $c-gray;
+  }
+}

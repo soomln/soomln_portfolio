@@ -32,6 +32,8 @@
   ※ 본문 문장은 초안입니다. 본인 말투로 다듬어 주세요.
 -->
   <body class="case">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
     <canvas class="marble" id="marble" aria-hidden="true"></canvas>
 
     <div class="cursor" aria-hidden="true">
@@ -46,7 +48,7 @@
       <span class="case-header__index"><!-- auto:index -->PROJECT 02<!-- /auto:index --></span>
     </header>
 
-    <main class="page case-page">
+    <main class="page case-page" id="main">
       <!-- COVER ================================================ -->
       <section class="case-hero">
         <p class="case-hero__label" data-reveal><!-- auto:label -->PROJECT 02 — DETAIL PAGE<!-- /auto:label --></p>
@@ -206,19 +208,21 @@
         <header class="case-section__head">
           <p class="case-section__num">04 / DETAIL PAGE</p>
           <h2 class="case-section__title" data-split>DETAIL.</h2>
-          <ol class="case-index" data-reveal="0.1">
-            <li><a href="#dl-01" data-cursor="hover">01 인트로</a></li>
-            <li><a href="#dl-02" data-cursor="hover">02 공감</a></li>
-            <li><a href="#dl-03" data-cursor="hover">03 제품 소개</a></li>
-            <li><a href="#dl-04" data-cursor="hover">04 하루 타임라인</a></li>
-            <li><a href="#dl-05" data-cursor="hover">05 핵심 성분</a></li>
-            <li><a href="#dl-06" data-cursor="hover">06 수분 지속력</a></li>
-            <li><a href="#dl-07" data-cursor="hover">07 텍스처</a></li>
-            <li><a href="#dl-08" data-cursor="hover">08 사용법</a></li>
-            <li><a href="#dl-09" data-cursor="hover">09 후기</a></li>
-            <li><a href="#dl-10" data-cursor="hover">10 제품 정보</a></li>
-            <li><a href="#dl-11" data-cursor="hover">11 마무리</a></li>
-          </ol>
+          <nav aria-label="상세페이지 목차">
+            <ol class="case-index" data-reveal="0.1">
+              <li><a href="#dl-01" data-cursor="hover">01 인트로</a></li>
+              <li><a href="#dl-02" data-cursor="hover">02 공감</a></li>
+              <li><a href="#dl-03" data-cursor="hover">03 제품 소개</a></li>
+              <li><a href="#dl-04" data-cursor="hover">04 하루 타임라인</a></li>
+              <li><a href="#dl-05" data-cursor="hover">05 핵심 성분</a></li>
+              <li><a href="#dl-06" data-cursor="hover">06 수분 지속력</a></li>
+              <li><a href="#dl-07" data-cursor="hover">07 텍스처</a></li>
+              <li><a href="#dl-08" data-cursor="hover">08 사용법</a></li>
+              <li><a href="#dl-09" data-cursor="hover">09 후기</a></li>
+              <li><a href="#dl-10" data-cursor="hover">10 제품 정보</a></li>
+              <li><a href="#dl-11" data-cursor="hover">11 마무리</a></li>
+            </ol>
+          </nav>
         </header>
         <div class="case-section__body">
           <p class="case-text" data-reveal style="margin-top: 0">
@@ -406,11 +410,11 @@
           부분을 하나씩 다시 찾아 적용하며 실전 감각을 되살릴 수 있었습니다.
         </p>
 
-        <div class="case-next" data-reveal="0.1">
+        <nav class="case-next" aria-label="다음 작품" data-reveal="0.1">
           <p class="case-next__label">NEXT PROJECT</p>
           <!-- auto:next --><a class="case-next__title" href="project-roll36.html" data-cursor="hover">ROLL 36. <span aria-hidden="true">→</span></a><!-- /auto:next -->
           <a class="pill" href="index.html#works" data-cursor="hover">← BACK TO WORKS</a>
-        </div>
+        </nav>
 
         <span class="rule rule--light case-end__rule"></span>
         <p class="case-end__copy">© 2026 Soomln. All rights reserved.</p>
