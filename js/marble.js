@@ -583,7 +583,9 @@
     gl.uniform1f(m.uScroll, window.scrollY);
     gl.uniform1f(m.uSecH, view.secH);
     gl.uniform1f(m.uDarkTop, view.darkTop);
-    gl.uniform1f(m.uUnit, view.w / 1440);
+    // phone layout: draw the smoke larger, a 1440 scale would be tiny on 390px
+    const phone = root.hasAttribute('data-mobile') && view.w <= 899;
+    gl.uniform1f(m.uUnit, view.w / (phone ? 720 : 1440));
     gl.uniform1f(m.uTime, (now - start) / 1000);
     gl.uniform1f(m.uStrength, SETTINGS.strength);
     gl.uniform1f(m.uCrop, SETTINGS.crop);

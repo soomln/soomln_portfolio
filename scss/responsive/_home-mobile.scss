@@ -1,0 +1,609 @@
+@use "../abstracts" as *;
+
+// Phone / small-tablet layout for the home page (≤ 899px).
+// The desktop layout places everything with Figma coordinates, so here every
+// section becomes a normal vertical stack instead.
+//
+// Pages opt in with <html data-mobile>. In this range 1 design px = 1/390 of
+// the screen (capped at 520px wide), so u(16) is about 16px on a phone.
+// !important: main.js writes --u inline for the desktop scale.
+$bp-mobile: 899px;
+$gutter: 20;
+$mobile-u: "min(100vw, 520px) / 390";
+
+// statues keep their desktop coordinates; only their own unit is scaled
+@mixin statue($w, $h, $scale) {
+  --u: calc(#{$mobile-u} * #{$scale});
+  position: relative;
+  inset: auto;
+  align-self: center;
+  flex: none;
+  width: u($w);
+  height: u($h);
+}
+
+// undo the absolute Figma placement
+@mixin flow {
+  position: static;
+  inset: auto;
+  width: auto;
+  transform: none;
+  white-space: normal;
+  word-break: keep-all;
+  text-box: normal;
+}
+
+.only-mobile {
+  display: none;
+}
+
+@media (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    --u: calc(#{$mobile-u}) !important;
+
+    .only-mobile {
+      display: inline;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      height: auto;
+      padding: u(28) u($gutter) u(56);
+    }
+
+    // ---------- shared header / footer ----------
+    .section-head {
+      &__label {
+        @include flow;
+        @include type(500, 15, 22, 0);
+      }
+
+      &__title {
+        @include flow;
+        margin-top: u(20);
+        @include type(400, 78, 82, 0.78);
+        white-space: nowrap; // letters are inline-blocks: never break inside a word
+      }
+
+      &__lead {
+        @include flow;
+        margin-top: u(20);
+        @include type(500, 18, 28, -0.4);
+      }
+
+      &__rule {
+        position: static;
+        width: 100%;
+        margin-top: u(20);
+      }
+    }
+
+    .section-foot {
+      &__rule {
+        position: static;
+        width: 100%;
+        margin-top: u(56);
+      }
+
+      &__left,
+      &__right {
+        @include flow;
+        align-self: flex-start;
+        padding: u(14) 0;
+        @include type(500, 15, 22, 0.3);
+      }
+    }
+
+    // ---------- 01 hero ----------
+    .hero {
+      min-height: 100svh;
+      padding-top: u(16);
+
+      &__logo {
+        position: static;
+        align-self: flex-start;
+        @include type(800, 24, 44);
+      }
+
+      &__meta {
+        top: u(16);
+        right: u($gutter);
+        @include type(400, 14, 44, 0.4);
+      }
+
+      &__intro {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: auto;
+        margin-top: u(44);
+      }
+
+      &__role {
+        gap: u(14);
+        height: u(24);
+        @include type(500, 16);
+      }
+
+      &__role-dot {
+        @include circle(14);
+      }
+
+      &__title {
+        position: static;
+        margin-top: u(16);
+        @include type(900, 66, 74, -0.6);
+      }
+
+      // sits right after "MEETS", on the second line of the title
+      &__arrow {
+        left: u(234);
+        top: u(126);
+        @include circle(48);
+        font-size: u(28);
+      }
+
+      &__lead {
+        @include flow;
+        margin-top: u(18);
+        @include type(500, 18, 28, -0.3);
+      }
+
+      &__visual {
+        position: relative;
+        inset: auto;
+        order: 1;
+        width: 100%;
+        height: u(500);
+        margin-top: u(36);
+        -webkit-mask: url("../assets/svg/hero-mask.svg") no-repeat center / 100% 100%;
+        mask: url("../assets/svg/hero-mask.svg") no-repeat center / 100% 100%;
+      }
+
+      &__expertise {
+        position: static;
+        order: 2;
+        margin-top: u(28);
+        @include type(500, 16, 26);
+      }
+
+      &__scroll {
+        display: none;
+      }
+    }
+
+    // ---------- 02 focus ----------
+    .focus {
+      &__headline {
+        @include flow;
+        @include type(400, 106, 108, 1);
+        white-space: nowrap;
+      }
+
+      &__visual {
+        @include statue(639, 959, 0.5);
+        margin-top: -34px;
+      }
+
+      &__motto {
+        @include flow;
+        margin-top: u(28);
+        @include type(700, 26, 34, 0);
+      }
+
+      &__rule-left {
+        position: static;
+        width: 100%;
+        height: 2px;
+        margin-top: u(20);
+      }
+
+      &__copy {
+        position: static;
+        width: auto;
+        margin-top: u(28);
+        gap: u(14);
+      }
+
+      &__copy-title {
+        @include flow;
+        @include type(700, 22, 30, 0);
+      }
+
+      &__copy-body {
+        @include flow;
+        @include type(500, 17, 27, 0);
+
+        br {
+          display: none; // let the sentence fill the line
+        }
+      }
+
+      &__list {
+        margin-top: u(32);
+      }
+
+      &__item:nth-child(n) {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: u(16);
+        padding: u(14) 0;
+        border-top: 1px solid rgba($c-black, 0.2);
+
+        dt,
+        dd {
+          @include flow;
+        }
+
+        dt { @include type(600, 15, 22, 0); }
+        dd { @include type(400, 14, 22, 0); text-align: right; }
+      }
+
+      &__barcode {
+        position: static;
+        width: u(170);
+        height: auto;
+        margin-top: u(24);
+      }
+
+      // side column: repeats the hero copy, decoration only
+      &__plus-left,
+      &__vol,
+      &__edition,
+      &__dmc,
+      &__rule-right,
+      &__plus-right,
+      &__swatches,
+      &__globe,
+      &__crosshair {
+        display: none;
+      }
+    }
+
+    // ---------- 03 about ----------
+    .about {
+      &__logo,
+      &__roles,
+      &__rule-right,
+      &__year,
+      &__plus,
+      &__swatches,
+      &__globe,
+      &__crosshair,
+      &__star {
+        display: none;
+      }
+
+      // the statue comes first in the markup; show it after the heading
+      &__label { order: 1; }
+      &__title { order: 2; }
+      &__lead { order: 3; }
+      &__rule { order: 4; }
+      &__visual { order: 5; }
+      &__hello { order: 6; }
+      &__desc { order: 7; }
+      &__rule-bottom { order: 10; }
+      &__footer { order: 11; }
+
+      &__label {
+        @include flow;
+        @include type(500, 15, 22, 0);
+      }
+
+      &__title {
+        @include flow;
+        margin-top: u(20);
+        @include type(400, 78, 82, 0.78);
+        white-space: nowrap;
+      }
+
+      &__lead {
+        @include flow;
+        margin-top: u(20);
+        @include type(600, 18, 28, -0.4);
+      }
+
+      &__rule {
+        position: static;
+        width: 100%;
+        height: 1px;
+        margin-top: u(20);
+      }
+
+      &__visual {
+        @include statue(571, 803, 0.56);
+        margin-top: 36px;
+      }
+
+      &__hello {
+        @include flow;
+        margin-top: u(36);
+        @include type(700, 28, 36, 0);
+      }
+
+      &__desc {
+        @include flow;
+        margin-top: u(14);
+        @include type(500, 17, 28, -0.4);
+      }
+
+      &__rule-bottom {
+        position: static;
+        width: 100%;
+        height: 1px;
+        margin-top: u(56);
+      }
+
+      &__footer {
+        @include flow;
+        padding: u(14) 0;
+        @include type(500, 15, 22, 0.3);
+      }
+    }
+
+    .about-card {
+      position: relative;
+      inset: auto;
+      order: 8;
+      width: 100%;
+      height: u(124);
+      margin-top: u(32);
+
+      &--style {
+        order: 9;
+        margin-top: u(12);
+      }
+
+      &__label { @include type(500, 14, 22, 0); left: u(18); }
+      &__title { @include type(700, 24, 30, 0); left: u(18); }
+      &__desc { @include type(500, 15, 24, -0.4); left: u(18); top: u(93); }
+    }
+
+    // ---------- 04 works ----------
+    .works {
+      &__count {
+        top: u(28);
+        right: u($gutter);
+        @include type(400, 20, 22);
+      }
+
+      &__grid {
+        position: static;
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: u(48);
+        margin-top: u(32);
+      }
+
+      &__soon {
+        gap: u(28);
+        min-height: u(300);
+        padding: u(26);
+      }
+
+      &__soon-top { @include type(700, 14, 22, 0.8); }
+      &__soon-bottom { @include type(500, 14, 22, 0.4); }
+      &__soon-bottom p { @include type(500, 17, 27, -0.36); }
+      &__soon-title { @include type(400, 76, 76, 0.7); }
+
+      .section-foot__left {
+        display: none;
+      }
+    }
+
+    .work-card {
+      &__thumb { height: u(430); }
+      &__tag { @include type(700, 13, 20, 0.4); }
+      &__num { @include type(400, 120, 124); }
+      &__meta { @include type(500, 14, 20, 0.4); }
+      &__title { @include type(700, 24, 32, -0.5); word-break: keep-all; }
+      &__desc { @include type(400, 16, 26, -0.3); color: $c-gray; }
+      &__tools { @include type(500, 13, 20, 0.6); }
+    }
+
+    // ---------- 05 skills ----------
+    .skills {
+      .section-head__title {
+        @include type(400, 70, 76, 0.7);
+      }
+
+      &__roles,
+      .section-foot__right {
+        display: none;
+      }
+
+      &__caption {
+        position: static;
+        margin-top: u(40);
+        @include type(700, 15, 22, 0.8);
+      }
+    }
+
+    .skill-list {
+      position: static;
+      width: 100%;
+      margin-top: u(8);
+    }
+
+    .skill-row {
+      gap: u(14);
+      padding: u(16) 0;
+
+      &__index { @include type(500, 14, 20, 0); }
+      &__name { @include type(700, 25, 34, -0.5); }
+      &__cat { @include type(500, 13, 18, 0); text-align: right; }
+    }
+
+    .process-grid {
+      position: static;
+      width: 100%;
+      grid-template-columns: 1fr;
+      gap: u(12);
+      margin-top: u(16);
+    }
+
+    .process-card {
+      height: auto;
+      gap: u(20);
+      padding: u(22);
+
+      &__step { @include type(400, 40, 44); }
+      &__title { @include type(700, 22, 30, 0.3); margin-bottom: u(4); }
+      &__desc { @include type(400, 16, 26, -0.3); color: $c-gray; }
+    }
+
+    // ---------- 06 contact ----------
+    .contact {
+      padding-bottom: u(20);
+
+      &__label {
+        @include flow;
+        @include type(500, 15, 22, 0);
+      }
+
+      &__logo {
+        top: u(28);
+        right: u($gutter);
+        @include type(700, 18, 22);
+      }
+
+      &__headline {
+        @include flow;
+        margin-top: u(24);
+        @include type(400, 78, 80, 0.78);
+        white-space: nowrap;
+      }
+
+      &__lead {
+        @include flow;
+        margin-top: u(22);
+        @include type(500, 18, 28, -0.4);
+      }
+
+      &__email-label {
+        @include flow;
+        margin-top: u(36);
+        @include type(700, 14, 20, 0.8);
+      }
+
+      &__email {
+        position: relative;
+        inset: auto;
+        align-self: flex-start;
+        padding: u(6) 0 u(10);
+        @include type(700, 32, 40, -0.8);
+
+        &::after {
+          top: auto;
+          bottom: 0;
+          height: 2px;
+        }
+      }
+
+      &__links {
+        position: static;
+        margin-top: u(24);
+      }
+
+      &__status {
+        position: static;
+        align-items: flex-start;
+        margin-top: u(24);
+        @include type(500, 15, 24, -0.2);
+        word-break: keep-all;
+      }
+
+      &__status-dot {
+        @include circle(10);
+        flex: none;
+        margin-top: u(7);
+      }
+
+      &__visual {
+        @include statue(580, 816, 0.67); // reaches both screen edges
+        order: 1;
+        margin-top: 44px;
+      }
+
+      // tucked onto the statue's lower-left corner
+      &__cta {
+        inset: auto;
+        order: 2;
+        position: relative;
+        margin-top: u(-150);
+        @include circle(124);
+        @include type(900, 20, 24, 0.3);
+      }
+
+      .section-foot__rule { order: 3; margin-top: u(44); }
+      &__copy { order: 4; }
+      &__top { order: 5; }
+
+      &__copy {
+        @include flow;
+        margin-top: u(16);
+        @include type(400, 14, 22, 0);
+      }
+
+      &__top {
+        position: static;
+        align-self: flex-start;
+        padding: u(11) 0;
+        @include type(500, 15, 22, 0.4);
+      }
+    }
+
+    // never smaller than a fingertip, even on 320px phones
+    .hero__logo,
+    .hero__arrow,
+    .section-foot__right,
+    .contact__top,
+    .pill {
+      min-width: 44px;
+      min-height: 44px;
+    }
+
+    .pill {
+      padding: u(12) u(24);
+      @include type(500, 16, 24, 0.5);
+    }
+  }
+}
+
+// large phones in landscape / small tablets
+@media (min-width: 600px) and (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    .section {
+      padding-inline: 40px;
+    }
+
+    .hero__meta,
+    .works__count,
+    .contact__logo {
+      right: 40px;
+    }
+
+    .hero__visual {
+      align-self: center;
+      width: u(400);
+      height: u(560);
+    }
+  }
+}
+
+// two columns once a card is wide enough for its tag and arrow
+@media (min-width: 680px) and (max-width: $bp-mobile) {
+  :root[data-mobile] {
+    .works__grid,
+    .process-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+
+    .works__soon-title {
+      @include type(400, 60, 62, 0.6);
+    }
+  }
+}
