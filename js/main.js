@@ -39,7 +39,10 @@
         }
       });
     };
-    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    // a <br> is a word break for screen readers too
+    const spoken = el.cloneNode(true);
+    spoken.querySelectorAll('br').forEach((br) => br.replaceWith(' '));
+    el.setAttribute('aria-label', spoken.textContent.replace(/\s+/g, ' ').trim());
     walk(el);
     el.dataset.chars = i;
   });

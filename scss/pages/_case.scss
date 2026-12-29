@@ -294,13 +294,17 @@ $gutter: 18;
 }
 
 // ---------- sections gallery ----------
+.case-scroll-hint {
+  display: none;
+}
+
 .case-gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: u(24);
   margin-top: u(40);
 
-  // full-width strips, one per row
+  // full-width strips, one per row (they scroll sideways on phones)
   &--wide {
     grid-template-columns: minmax(0, 1fr);
   }

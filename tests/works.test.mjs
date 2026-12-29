@@ -158,6 +158,18 @@ for (const [name, override, damage, expected] of broken) {
   });
 }
 
+test('상세 페이지에 [작성: …] 칸이 남아 있으면 멈춘다', async () => {
+  const root = await makeSite({ count: 2 });
+  const before = await read(root, 'index.html');
+  await writeFile(path.join(root, 'project-w1.html'), `${await read(root, 'project-w1.html')}<p>[작성: 역할]</p>`);
+  await assert.rejects(buildWorks(root), (error) => {
+    assert.ok(error instanceof WorksError);
+    assert.match(error.message, /project-w1\.html.*\[작성/);
+    return true;
+  });
+  assert.equal(await read(root, 'index.html'), before);
+});
+
 test('작품 파일이 하나도 없으면 카드를 지우지 않고 멈춘다', async () => {
   const root = await makeSite({ count: 0 });
   await assert.rejects(buildWorks(root), WorksError);

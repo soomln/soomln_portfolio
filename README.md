@@ -65,9 +65,10 @@ npm run dev      # Sass 자동 빌드 + http://localhost:5173 서버 실행 (종
 ## 작품 추가하기
 
 1. `npm run new -- 작품이름` — 내용 파일과 상세 페이지 틀을 만듭니다. 이름은 영문 소문자, 숫자, 하이픈으로 씁니다.
-2. `content/projects/작품이름.json`과 `project-작품이름.html`을 채우고 이미지를 넣습니다.
+2. `content/projects/작품이름.json`과 `project-작품이름.html`을 채우고 이미지를 넣습니다. `[작성: …]` 칸이 남아 있으면 다음 단계에서 알려 줍니다.
 3. `npm run build` — 메인 카드, 작품 번호, 다음 작품 링크, 공유 정보를 한 번에 반영합니다.
 4. `npm test` — 페이지 구조와 스크립트를 검사합니다.
+5. GitHub의 `main`에 올리면 사이트에 반영됩니다.
 
 ## 출처
 

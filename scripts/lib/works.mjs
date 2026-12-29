@@ -210,6 +210,8 @@ export async function buildWorks(root) {
       problems.push(`${file}: 파일을 읽을 수 없습니다.`);
       continue;
     }
+    const blank = before.match(/\[작성[^\]\n]*\]?/);
+    if (blank) problems.push(`${file}: 채우지 않은 칸이 있습니다: ${blank[0]}`);
     let after = before;
     for (const [name, content] of Object.entries(blocks)) {
       try {

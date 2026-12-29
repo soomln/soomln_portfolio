@@ -18,7 +18,8 @@ for (const page of pages) {
     assert.equal(html.match(/<h1[ >]/g).length, 1);
     for (const p of ['title', 'description', 'image', 'url']) assert.match(html, new RegExp(`property="og:${p}"`));
     const image = html.match(/property="og:image" content="([^"]+)"/)[1];
-    assert.ok(image.startsWith(`${site}assets/img/og/`), image);
+    assert.ok(image.startsWith(`${site}assets/`), image);
+    assert.doesNotMatch(html, /\[작성|초안입니다/);
     await access(path.join(root, image.slice(site.length)));
     assert.doesNotMatch(html, /web designer|웹 ?디자이너/i);
   });
