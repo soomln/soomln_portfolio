@@ -1,0 +1,17 @@
+{
+  "order": 2,
+  "slug": "daylong",
+  "title": "DAYLONG 수분 세럼 상세페이지",
+  "shortTitle": "DAYLONG",
+  "tag": "DETAIL PAGE",
+  "year": 2026,
+  "description": "속건조 직장인의 하루를 따라가는 화장품 상세페이지. 기획부터 이미지 합성, 디자인까지 진행했습니다.",
+  "tools": [
+    "FIGMA",
+    "PHOTOSHOP",
+    "AI IMAGE"
+  ],
+  "thumbnail": "assets/img/work-daylong.jpg",
+  "thumbnailAlt": "물 위에 선 DAYLONG 수분 세럼 병",
+  "ogImage": "assets/img/og/daylong.jpg"
+}

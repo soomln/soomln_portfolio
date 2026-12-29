@@ -4,8 +4,10 @@
   "private": true,
   "description": "Soomln web designer portfolio — HTML / Sass / vanilla JS + WebGL marble",
   "scripts": {
-    "build": "sass scss/main.scss css/main.css --no-source-map",
+    "build": "npm run sass && npm run works",
+    "sass": "sass scss/main.scss css/main.css --no-source-map",
     "works": "node scripts/works.mjs",
+    "new": "node scripts/new-work.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
     "watch": "sass --watch scss/main.scss css/main.css --no-source-map",
     "start": "http-server . -c-1 -p 5173 -o",

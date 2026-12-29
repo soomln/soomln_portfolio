@@ -363,6 +363,8 @@ $mobile-u: "min(100vw, 520px) / 390";
 
     // ---------- 04 works ----------
     .works {
+      min-height: 0;
+
       &__count {
         top: u(28);
         right: u($gutter);
@@ -374,7 +376,7 @@ $mobile-u: "min(100vw, 520px) / 390";
         width: 100%;
         grid-template-columns: 1fr;
         gap: u(48);
-        margin-top: u(32);
+        margin: u(32) 0 0;
       }
 
       &__soon {

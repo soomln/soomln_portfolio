@@ -1,0 +1,18 @@
+{
+  "order": 1,
+  "slug": "portfolio",
+  "title": "Soomln 포트폴리오 웹사이트",
+  "shortTitle": "PORTFOLIO WEB",
+  "tag": "PORTFOLIO WEB",
+  "year": 2026,
+  "description": "Figma로 디자인하고 코드로 구현한 포트폴리오. WebGL 연기 배경과 인터랙션을 담았습니다.",
+  "tools": [
+    "FIGMA",
+    "SASS",
+    "WEBGL"
+  ],
+  "thumbnail": "assets/img/work-portfolio.jpg",
+  "thumbnailAlt": "Soomln 포트폴리오 웹사이트 연락처 화면",
+  "thumbnailPosition": "82% center",
+  "ogImage": "assets/img/og/portfolio.jpg"
+}

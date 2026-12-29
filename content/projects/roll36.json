@@ -1,0 +1,17 @@
+{
+  "order": 3,
+  "slug": "roll36",
+  "title": "ROLL 36 니트 상세페이지",
+  "shortTitle": "ROLL 36",
+  "tag": "DETAIL PAGE",
+  "year": 2026,
+  "description": "필름 한 롤에 담은 겨울밤 콘셉트의 남녀 공용 니트 상세페이지입니다.",
+  "tools": [
+    "FIGMA",
+    "PHOTOSHOP",
+    "AI IMAGE"
+  ],
+  "thumbnail": "assets/img/work-roll36.jpg",
+  "thumbnailAlt": "필름 프레임 네 장 위에 Frame Half-neck Knit 제목이 놓인 ROLL 36 커버",
+  "ogImage": "assets/img/og/roll36.jpg"
+}
